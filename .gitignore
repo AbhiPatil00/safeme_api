@@ -1,0 +1,16 @@
+# Log files
+*.log
+missing_paths.log
+php_debug.log
+contacts_debug.log
+debug_requests.log
+
+# Local data & secret files
+data/
+users_data/
+*.json
+db.php
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /safeme_api/
+
+# अस्तित्वात असलेली फाइल किंवा फोल्डर असल्यास थेट चालू द्या
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# बाकी सर्व API routes index.php कडे पाठवा
+RewriteRule ^ index.php [QSA,L]
